@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For Khushboo ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #ff758c, #ff7eb3);
+      color: white;
+      text-align: center;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 700px;
+      margin: auto;
+      padding: 30px;
+      animation: fadeIn 2s ease-in;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+      animation: slideDown 1.5s ease;
+    }
+
+    .box {
+      background: rgba(0,0,0,0.25);
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      margin-top: 20px;
+      animation: fadeIn 2s ease;
+    }
+
+    p {
+      line-height: 1.8;
+      font-size: 17px;
+    }
+
+    .shayari {
+      margin-top: 20px;
+      font-style: italic;
+      color: #ffe6ea;
+      opacity: 0;
+      animation: fadeInUp 1.5s forwards;
+    }
+
+    .shayari:nth-child(1) { animation-delay: 1s; }
+    .shayari:nth-child(2) { animation-delay: 2s; }
+    .shayari:nth-child(3) { animation-delay: 3s; }
+    .shayari:nth-child(4) { animation-delay: 4s; }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 10px;
+      background: red;
+      color: white;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    #extra {
+      display: none;
+      margin-top: 20px;
+      font-size: 16px;
+    }
+
+    h3 {
+      margin-top: 25px;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideDown {
+      from { transform: translateY(-40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      from { transform: translateY(20px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    /* Hearts */
+    .heart {
+      position: fixed;
+      color: rgba(255,255,255,0.7);
+      animation: floatUp 6s linear infinite;
+    }
+
+    @keyframes floatUp {
+      0% {
+        bottom: -10px;
+        transform: translateX(0);
+        opacity: 1;
+      }
+      100% {
+        bottom: 100%;
+        transform: translateX(50px);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Floating hearts -->
+<script>
+for(let i=0;i<15;i++){
+  let heart = document.createElement("div");
+  heart.innerHTML = "❤️";
+  heart.className = "heart";
+  heart.style.left = Math.random()*100 + "vw";
+  heart.style.fontSize = Math.random()*20 + 10 + "px";
+  heart.style.animationDuration = (Math.random()*5 + 5) + "s";
+  document.body.appendChild(heart);
+}
+</script>
+
+<div class="container">
+
+  <h1>For My Khushboo ❤️</h1>
+
+  <div class="box">
+
+    <p>
+      Thoda sa naraaz hona bhi theek hai tumhara,<br>
+      Par zyada der tak khafa rehna achha nahi lagta… 🥺<br>
+      Kyuki tumhari smile hi meri aadat hai ❤️
+    </p>
+
+    <p>
+      Maan jao na ab… itni si baat pe rootho mat,<br>
+      Tum haste ho toh din ban jaata hai mera 💕
+    </p>
+
+    <div class="shayari">
+      “Gussa tum par suit nahi karta,<br>
+      Tum toh sirf pyari si lagti ho muskurate hue 😊❤️”
+    </div>
+
+    <div class="shayari">
+      “Mana ki maine thoda tang kiya hoga tumhe,<br>
+      Par dil se tumhe hamesha khush hi dekhna chahta hoon 💖”
+    </div>
+
+    <div class="shayari">
+      “Tum naraaz ho aur main mana bhi na paun,<br>
+      Itna bhi strong nahi hoon main… 🥺❤️”
+    </div>
+
+    <div class="shayari">
+      “Chalo ab smile kar do ek baar,<br>
+      Meri saari galtiyan maaf ho jayengi us ek smile ke saath 💕”
+    </div>
+
+    <button onclick="showExtra()">Click Here ❤️</button>
+
+    <div id="extra">
+      Achha ab maan bhi jao na… 😅❤️<br>
+      Warna mujhe aur mehnat karni padegi tumhe manane me 💕<br><br>
+      Sach bolu… tum naraaz ho tab bhi sabse cute lagti ho 💖<br><br>
+
+      <b>
+      Love you so much my dear Khushboo Gupta ❤️<br>
+      my cutuuu, my everything 💖<br>
+      I love you so so so muchh 🥺❤️
+      </b>
+    </div>
+
+    <h3>Always with you ❤️</h3>
+
+  </div>
+
+</div>
+
+<script>
+function showExtra(){
+  document.getElementById("extra").style.display = "block";
+}
+</script>
+
+</body>
+</html>
